@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1, "id": "fairmont", "version": "${version}",
+  "name": "Fairview - The Last Window", "license":"MIT",
+  "contact":{"sources":"https://github.com/KyokiLuna/fairview-1.20.1-mod-fabric"},
+  "description":"Choose Fairview under World Type to begin the Fairmont campaign.", "environment": "*",
+  "mixins":["fairmont.mixins.json"],
+  "entrypoints": {"main":["fairmont.Fairmont"],"client":["fairmont.FairmontClient"]},
+  "depends":{"minecraft":"1.20.1","java":">=17","fabricloader":">=0.15.11","fabric-api":">=0.92.2"}
+}

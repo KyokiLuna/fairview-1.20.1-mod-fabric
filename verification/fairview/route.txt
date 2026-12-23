@@ -1,0 +1,202 @@
+Fairview built 141556 terrain blocks from town template
+ROUTE 0 drive stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=-23}
+ROUTE 1 lift stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=-23}
+ROUTE 2 porch stage=0 line=-1 pos=BlockPos{x=-76, y=64, z=-20}
+ROUTE 3 turn stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-29}
+ROUTE 4 top stage=0 line=-1 pos=BlockPos{x=-81, y=64, z=-38}
+ROUTE 5 desk stage=0 line=-1 pos=BlockPos{x=-82, y=70, z=-30}
+ROUTE 6 boxes stage=0 line=-1 pos=BlockPos{x=-79, y=70, z=-42}
+ROUTE 7 knock#0 stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-43}
+ROUTE 7 knock#3 stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-43}
+ROUTE 7 knock#0 stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-42}
+ROUTE 7 knock#1 stage=0 line=-1 pos=BlockPos{x=-61, y=70, z=-42}
+ROUTE 7 knock#2 stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-29}
+ROUTE 7 knock stage=0 line=-1 pos=BlockPos{x=-80, y=64, z=-43}
+ROUTE 8 hello stage=0 line=-1 pos=BlockPos{x=-74, y=70, z=-37}
+ROUTE 9 invite stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=-27}
+ROUTE 10 fridge stage=0 line=-1 pos=BlockPos{x=-67, y=64, z=-24}
+ROUTE 11 cross stage=0 line=-1 pos=BlockPos{x=-80, y=64, z=-44}
+ROUTE 12 walk stage=0 line=-1 pos=BlockPos{x=-67, y=64, z=9}
+ROUTE 13 bell stage=0 line=-1 pos=BlockPos{x=-35, y=64, z=-6}
+ROUTE 14 wall#0 stage=0 line=-1 pos=BlockPos{x=-35, y=64, z=-58}
+ROUTE 14 wall#3 stage=0 line=-1 pos=BlockPos{x=-35, y=64, z=-58}
+ROUTE 14 wall#0 stage=0 line=-1 pos=BlockPos{x=-35, y=64, z=-59}
+ROUTE 14 wall#1 stage=0 line=-1 pos=BlockPos{x=-45, y=64, z=-65}
+ROUTE 14 wall#2 stage=0 line=-1 pos=BlockPos{x=-34, y=64, z=-70}
+ROUTE 14 wall stage=0 line=-1 pos=BlockPos{x=-29, y=64, z=-80}
+ROUTE 15 lake stage=0 line=-1 pos=BlockPos{x=-43, y=64, z=-78}
+ROUTE 16 pier stage=0 line=-1 pos=BlockPos{x=50, y=65, z=67}
+ROUTE 17 supper stage=0 line=-1 pos=BlockPos{x=49, y=65, z=61}
+ROUTE 18 night stage=0 line=-1 pos=BlockPos{x=-79, y=64, z=-33}
+ROUTE 19 breakfast stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-43}
+ROUTE 20 coins stage=0 line=-1 pos=BlockPos{x=-77, y=64, z=-34}
+ROUTE 21 wheels stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-30}
+ROUTE 22 stop stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-9}
+ROUTE 23 wallet stage=0 line=-1 pos=BlockPos{x=-67, y=64, z=10}
+ROUTE 24 first stage=0 line=-1 pos=BlockPos{x=-64, y=64, z=8}
+ROUTE 25 second stage=0 line=-1 pos=BlockPos{x=-63, y=64, z=7}
+ROUTE 26 third stage=0 line=-1 pos=BlockPos{x=-59, y=64, z=6}
+ROUTE 27 brake stage=0 line=-1 pos=BlockPos{x=-61, y=64, z=13}
+ROUTE 28 run stage=0 line=-1 pos=BlockPos{x=-64, y=64, z=9}
+ROUTE 29 wash stage=0 line=-1 pos=BlockPos{x=-34, y=64, z=-9}
+ROUTE 30 seat stage=0 line=-1 pos=BlockPos{x=-45, y=64, z=-67}
+ROUTE 31 paper#0 stage=0 line=-1 pos=BlockPos{x=-34, y=64, z=-70}
+ROUTE 31 paper#1 stage=0 line=-1 pos=BlockPos{x=-45, y=64, z=-69}
+ROUTE 31 paper#2 stage=0 line=-1 pos=BlockPos{x=-41, y=64, z=-74}
+ROUTE 31 paper stage=0 line=-1 pos=BlockPos{x=-29, y=64, z=-67}
+ROUTE 32 locker stage=0 line=-1 pos=BlockPos{x=-29, y=64, z=-79}
+ROUTE 33 cruiser stage=0 line=-1 pos=BlockPos{x=-43, y=64, z=-64}
+ROUTE 34 interview stage=0 line=-1 pos=BlockPos{x=-54, y=64, z=-6}
+ROUTE 35 statement stage=0 line=-1 pos=BlockPos{x=-64, y=64, z=-38}
+ROUTE 36 alibi stage=0 line=-1 pos=BlockPos{x=-64, y=64, z=-32}
+ROUTE 37 chase stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-35}
+ROUTE 38 arrest stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-24}
+ROUTE 39 answer stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=-12}
+ROUTE 40 key stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=-10}
+ROUTE 41 dad stage=0 line=-1 pos=BlockPos{x=-65, y=64, z=-16}
+ROUTE 42 phone stage=0 line=-1 pos=BlockPos{x=-70, y=64, z=-28}
+ROUTE 43 room#0 stage=0 line=-1 pos=BlockPos{x=-76, y=64, z=-45}
+ROUTE 43 room#1 stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-41}
+ROUTE 43 room#2 stage=0 line=-1 pos=BlockPos{x=-61, y=70, z=-40}
+ROUTE 43 room#3 stage=0 line=-1 pos=BlockPos{x=-81, y=64, z=-44}
+ROUTE 43 room stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=-23}
+ROUTE 44 absent stage=0 line=-1 pos=BlockPos{x=-79, y=70, z=-43}
+ROUTE 45 driver stage=0 line=-1 pos=BlockPos{x=-79, y=64, z=-33}
+ROUTE 46 receipt stage=0 line=-1 pos=BlockPos{x=-67, y=64, z=10}
+ROUTE 47 copy#0 stage=0 line=-1 pos=BlockPos{x=15, y=64, z=-31}
+ROUTE 47 copy#1 stage=0 line=-1 pos=BlockPos{x=-67, y=64, z=9}
+ROUTE 47 copy#2 stage=0 line=-1 pos=BlockPos{x=-35, y=64, z=-7}
+ROUTE 47 copy#3 stage=0 line=-1 pos=BlockPos{x=-35, y=64, z=-59}
+ROUTE 47 copy stage=0 line=-1 pos=BlockPos{x=29, y=64, z=-29}
+ROUTE 48 station stage=0 line=-1 pos=BlockPos{x=54, y=64, z=-31}
+ROUTE 49 water stage=0 line=-1 pos=BlockPos{x=81, y=64, z=60}
+ROUTE 50 call#0 stage=0 line=-1 pos=BlockPos{x=51, y=65, z=68}
+ROUTE 50 call#1 stage=0 line=-1 pos=BlockPos{x=-82, y=64, z=71}
+ROUTE 50 call#2 stage=0 line=-1 pos=BlockPos{x=-69, y=64, z=67}
+ROUTE 50 call#3 stage=0 line=-1 pos=BlockPos{x=-55, y=64, z=54}
+ROUTE 50 call stage=0 line=-1 pos=BlockPos{x=-53, y=64, z=10}
+ROUTE 51 message stage=0 line=-1 pos=BlockPos{x=-76, y=64, z=-45}
+ROUTE 52 saturday stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-43}
+ROUTE 53 closet stage=0 line=-1 pos=BlockPos{x=-70, y=70, z=-41}
+ROUTE 54 opinion stage=1 line=-1 pos=BlockPos{x=-73, y=70, z=-41}
+ROUTE 55 party stage=1 line=-1 pos=BlockPos{x=-70, y=64, z=-29}
+ROUTE 56 cake#0 stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=22}
+ROUTE 56 cake#3 stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=22}
+ROUTE 56 cake#0 stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=23}
+ROUTE 56 cake#1 stage=1 line=-1 pos=BlockPos{x=-72, y=64, z=25}
+ROUTE 56 cake#2 stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=34}
+ROUTE 56 cake stage=1 line=-1 pos=BlockPos{x=-59, y=64, z=50}
+ROUTE 57 badge stage=1 line=-1 pos=BlockPos{x=-74, y=64, z=43}
+ROUTE 58 bank stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=47}
+ROUTE 59 jail stage=1 line=-1 pos=BlockPos{x=-71, y=64, z=45}
+ROUTE 60 dance stage=1 line=-1 pos=BlockPos{x=-60, y=64, z=47}
+ROUTE 61 gate stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=49}
+ROUTE 62 block stage=1 line=-1 pos=BlockPos{x=-58, y=64, z=43}
+ROUTE 63 rush stage=1 line=-1 pos=BlockPos{x=-62, y=64, z=44}
+ROUTE 64 patio stage=1 line=-1 pos=BlockPos{x=-64, y=64, z=46}
+ROUTE 65 kitchen stage=1 line=-1 pos=BlockPos{x=-66, y=64, z=40}
+ROUTE 66 last stage=1 line=-1 pos=BlockPos{x=-72, y=64, z=27}
+ROUTE 67 hall stage=1 line=-1 pos=BlockPos{x=-69, y=64, z=29}
+ROUTE 68 keith stage=1 line=-1 pos=BlockPos{x=-65, y=64, z=31}
+ROUTE 69 flash stage=1 line=-1 pos=BlockPos{x=-62, y=64, z=34}
+ROUTE 70 ward stage=1 line=-1 pos=BlockPos{x=-64, y=64, z=36}
+ROUTE 71 pulse stage=2 line=-1 pos=BlockPos{x=-70, y=64, z=79}
+ROUTE 72 news stage=2 line=-1 pos=BlockPos{x=-73, y=64, z=81}
+ROUTE 73 signal stage=2 line=-1 pos=BlockPos{x=-70, y=64, z=76}
+ROUTE 74 visitor stage=2 line=-1 pos=BlockPos{x=-72, y=64, z=82}
+ROUTE 75 corridor stage=2 line=-1 pos=BlockPos{x=-70, y=64, z=77}
+ROUTE 76 unwrap#0 stage=2 line=-1 pos=BlockPos{x=-82, y=64, z=71}
+ROUTE 76 unwrap#1 stage=2 line=-1 pos=BlockPos{x=-81, y=64, z=75}
+ROUTE 76 unwrap#2 stage=2 line=-1 pos=BlockPos{x=-70, y=64, z=68}
+ROUTE 76 unwrap#3 stage=2 line=-1 pos=BlockPos{x=-70, y=64, z=77}
+ROUTE 76 unwrap stage=2 line=-1 pos=BlockPos{x=-74, y=64, z=85}
+ROUTE 77 delight stage=2 line=-1 pos=BlockPos{x=-72, y=64, z=82}
+ROUTE 78 discharge stage=2 line=-1 pos=BlockPos{x=-74, y=64, z=85}
+ROUTE 79 home stage=2 line=-1 pos=BlockPos{x=-70, y=64, z=68}
+ROUTE 80 ash stage=3 line=-1 pos=BlockPos{x=-69, y=64, z=-22}
+ROUTE 81 memorial stage=3 line=-1 pos=BlockPos{x=-66, y=64, z=21}
+ROUTE 82 pizza stage=3 line=-1 pos=BlockPos{x=-73, y=64, z=45}
+ROUTE 83 together#0 stage=3 line=-1 pos=BlockPos{x=15, y=64, z=-31}
+ROUTE 83 together#1 stage=3 line=-1 pos=BlockPos{x=-35, y=64, z=-59}
+ROUTE 83 together#2 stage=3 line=-1 pos=BlockPos{x=-66, y=64, z=9}
+ROUTE 83 together#3 stage=3 line=-1 pos=BlockPos{x=54, y=64, z=-31}
+ROUTE 83 together stage=3 line=-1 pos=BlockPos{x=18, y=64, z=66}
+ROUTE 84 family stage=3 line=-1 pos=BlockPos{x=50, y=65, z=68}
+ROUTE 85 lamp stage=3 line=-1 pos=BlockPos{x=-78, y=64, z=-32}
+ROUTE 86 bath#0 stage=3 line=-1 pos=BlockPos{x=-79, y=70, z=-43}
+ROUTE 86 bath#1 stage=3 line=-1 pos=BlockPos{x=-79, y=70, z=-43}
+ROUTE 86 bath#2 stage=3 line=-1 pos=BlockPos{x=-61, y=70, z=-42}
+ROUTE 86 bath#3 stage=3 line=-1 pos=BlockPos{x=-78, y=64, z=-33}
+ROUTE 86 bath stage=3 line=-1 pos=BlockPos{x=-70, y=64, z=-29}
+ROUTE 87 mirror stage=3 line=-1 pos=BlockPos{x=-69, y=70, z=-43}
+ROUTE 88 mother stage=4 line=-1 pos=BlockPos{x=-69, y=70, z=-43}
+ROUTE 89 whisper stage=4 line=-1 pos=BlockPos{x=-70, y=70, z=-41}
+ROUTE 90 drawer stage=4 line=-1 pos=BlockPos{x=-66, y=70, z=-37}
+ROUTE 91 climb stage=5 line=-1 pos=BlockPos{x=-80, y=64, z=-46}
+ROUTE 92 bed stage=5 line=-1 pos=BlockPos{x=-82, y=70, z=-29}
+ROUTE 93 parents stage=5 line=-1 pos=BlockPos{x=-61, y=70, z=-42}
+ROUTE 94 wire stage=5 line=-1 pos=BlockPos{x=-60, y=70, z=-43}
+ROUTE 95 lastknock stage=5 line=-1 pos=BlockPos{x=-65, y=70, z=-38}
+ROUTE 96 liu stage=5 line=-1 pos=BlockPos{x=-79, y=70, z=-38}
+ROUTE 97 sleep stage=5 line=-1 pos=BlockPos{x=-79, y=70, z=-43}
+ROUTE 98 street stage=5 line=-1 pos=BlockPos{x=-77, y=70, z=-45}
+ROUTE 99 cutthrough stage=4 line=-1 pos=BlockPos{x=-69, y=64, z=-14}
+ROUTE 100 escape stage=4 line=-1 pos=BlockPos{x=-39, y=64, z=-6}
+ROUTE 101 hide#0 stage=4 line=-1 pos=BlockPos{x=-13, y=64, z=49}
+ROUTE 101 hide#1 stage=4 line=-1 pos=BlockPos{x=-35, y=64, z=21}
+ROUTE 101 hide#2 stage=4 line=-1 pos=BlockPos{x=-35, y=64, z=53}
+ROUTE 101 hide#3 stage=4 line=-1 pos=BlockPos{x=12, y=64, z=58}
+ROUTE 101 hide stage=4 line=-1 pos=BlockPos{x=18, y=64, z=80}
+ROUTE 102 heal stage=4 line=-1 pos=BlockPos{x=18, y=64, z=76}
+ROUTE 103 knocks stage=4 line=-1 pos=BlockPos{x=17, y=64, z=72}
+ROUTE 104 notices#0 stage=4 line=-1 pos=BlockPos{x=19, y=64, z=74}
+ROUTE 104 notices#1 stage=4 line=-1 pos=BlockPos{x=-67, y=64, z=10}
+ROUTE 104 notices#2 stage=4 line=-1 pos=BlockPos{x=-70, y=64, z=68}
+ROUTE 104 notices#3 stage=4 line=-1 pos=BlockPos{x=-35, y=64, z=-58}
+ROUTE 104 notices stage=4 line=-1 pos=BlockPos{x=54, y=64, z=-31}
+ROUTE 105 radio stage=4 line=-1 pos=BlockPos{x=81, y=64, z=60}
+ROUTE 106 shop stage=4 line=-1 pos=BlockPos{x=81, y=64, z=54}
+ROUTE 107 storm stage=4 line=-1 pos=BlockPos{x=96, y=64, z=-32}
+ROUTE 108 screen#0 stage=4 line=-1 pos=BlockPos{x=73, y=64, z=-29}
+ROUTE 108 screen#1 stage=4 line=-1 pos=BlockPos{x=96, y=64, z=-31}
+ROUTE 108 screen#2 stage=4 line=-1 pos=BlockPos{x=50, y=65, z=67}
+ROUTE 108 screen#3 stage=4 line=-1 pos=BlockPos{x=81, y=64, z=59}
+ROUTE 108 screen stage=4 line=-1 pos=BlockPos{x=18, y=64, z=73}
+ROUTE 109 reply stage=4 line=-1 pos=BlockPos{x=54, y=64, z=-31}
+ROUTE 110 return stage=4 line=-1 pos=BlockPos{x=53, y=64, z=-34}
+ROUTE 111 spare stage=4 line=-1 pos=BlockPos{x=-67, y=64, z=9}
+ROUTE 112 clock stage=4 line=-1 pos=BlockPos{x=-69, y=64, z=-24}
+ROUTE 113 yard stage=4 line=-1 pos=BlockPos{x=-37, y=64, z=24}
+ROUTE 114 inside stage=4 line=-1 pos=BlockPos{x=-31, y=64, z=44}
+ROUTE 115 witness stage=4 line=-1 pos=BlockPos{x=-37, y=64, z=32}
+ROUTE 116 headlights stage=4 line=-1 pos=BlockPos{x=-33, y=64, z=37}
+ROUTE 117 glass stage=4 line=-1 pos=BlockPos{x=-36, y=64, z=34}
+ROUTE 118 sprint stage=4 line=-1 pos=BlockPos{x=-31, y=64, z=39}
+ROUTE 119 report#0 stage=4 line=-1 pos=BlockPos{x=-12, y=64, z=47}
+ROUTE 119 report#1 stage=4 line=-1 pos=BlockPos{x=-53, y=64, z=10}
+ROUTE 119 report#2 stage=4 line=-1 pos=BlockPos{x=15, y=64, z=-31}
+ROUTE 119 report#3 stage=4 line=-1 pos=BlockPos{x=81, y=64, z=60}
+ROUTE 119 report stage=4 line=-1 pos=BlockPos{x=-37, y=64, z=22}
+ROUTE 120 coda stage=4 line=-1 pos=BlockPos{x=18, y=64, z=72}
+SYSTEM menu CraftingScreenHandler
+SYSTEM accounts 0
+ROUTE FREE 24 entity.minecraft.player SURVIVAL
+SYSTEM protection 5.42976 vs 8.0, durability spent 2
+SYSTEM menu FurnaceScreenHandler
+ROUTE FREE 60 entity.fairmont.jeff SPECTATOR
+SYSTEM animal remains 1
+SYSTEM driving true
+SYSTEM ride Motor['Vehicle'/24, l='ServerLevel[Fairmont  /  The Last Window]', x=-61.50, y=64.00, z=-12.46] speed 0.27222222222222214
+SYSTEM remains 25 Cow   /   600s remaining
+SYSTEM remains 28 Pose adjusted
+SYSTEM remains 29 Pigment collected
+SYSTEM remains 30 Entrails collected
+SYSTEM remains 26 Carrying Cow
+SYSTEM remains 27 Placed
+SYSTEM paint aim Mutable{x=-64, y=85, z=-7}
+SYSTEM painted and preserved deadline
+SYSTEM animal bag restored and food consumed
+SYSTEM placed body cleaned up
+SYSTEM TV switched on
+ROUTE COMPLETE
+BUILD SUCCESSFUL in 4m 28s

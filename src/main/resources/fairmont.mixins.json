@@ -1,0 +1,5 @@
+{
+ "required":true, "package":"fairmont.mixin", "compatibilityLevel":"JAVA_17",
+ "mixins":["AnimalMixin","MindMixin"],
+ "client":["CameraMixin","ControlMixin","StatusMixin","PackMixin","GradeMixin"], "injectors":{"defaultRequire":1}
+}

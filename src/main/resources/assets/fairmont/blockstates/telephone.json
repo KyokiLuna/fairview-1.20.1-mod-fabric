@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"fairmont:block/telephone","y":0},"facing=east":{"model":"fairmont:block/telephone","y":90},"facing=south":{"model":"fairmont:block/telephone","y":180},"facing=west":{"model":"fairmont:block/telephone","y":270}}}

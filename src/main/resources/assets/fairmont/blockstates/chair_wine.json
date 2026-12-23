@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"fairmont:block/chair_wine","y":0},"facing=east":{"model":"fairmont:block/chair_wine","y":90},"facing=south":{"model":"fairmont:block/chair_wine","y":180},"facing=west":{"model":"fairmont:block/chair_wine","y":270}}}

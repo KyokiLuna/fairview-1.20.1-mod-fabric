@@ -1,0 +1,49 @@
+// Orthographic front faces. One Blockbench unit spans ten logical GUI pixels.
+def model = file('art/Fairview-Field.bbmodel')
+def sheets = layout.buildDirectory.dir('fieldResources')
+tasks.register('fieldEquipment') {
+    inputs.file model
+    outputs.dir sheets
+    doLast {
+        def bb = new groovy.json.JsonSlurper().parse(model)
+        def output = sheets.get().dir('assets/fairmont/textures/field').asFile
+        output.deleteDir()
+        output.mkdirs()
+        def pieces = bb.elements.collectEntries { [(it.uuid):it] }
+        def groups = bb.groups.collectEntries { [(it.uuid):it] }
+        def sources = bb.textures.collect {
+            javax.imageio.ImageIO.read(new ByteArrayInputStream(it.source.split(',')[1].decodeBase64()))
+        }
+        def px = { v -> Math.round(v.doubleValue()*40) as int }
+        bb.outliner.each { node ->
+            def group = groups[node.uuid]
+            def layers = node.children.collect { pieces[it] }.findAll { it.export != false && it.visibility != false }
+            layers.sort { a,b -> b.from[2] <=> a.from[2] }
+            def plate = layers.first()
+            int w=px(plate.to[0]-plate.from[0]), h=px(plate.to[1]-plate.from[1])
+            def image=new java.awt.image.BufferedImage(w,h,java.awt.image.BufferedImage.TYPE_INT_ARGB)
+            def graphics=image.createGraphics()
+            graphics.setRenderingHint(java.awt.RenderingHints.KEY_INTERPOLATION, java.awt.RenderingHints.VALUE_INTERPOLATION_BILINEAR)
+            layers.each { part ->
+                def face=part.faces.north
+                def tex=bb.textures[face.texture]
+                def src=sources[face.texture]
+                def uv=face.uv.withIndex().collect { v,i ->
+                    Math.round(v.doubleValue()*(i%2 ? src.height/tex.uv_height : src.width/tex.uv_width)) as int
+                }
+                int x=px(part.from[0]-plate.from[0]), y=px(plate.to[1]-part.to[1])
+                int x2=px(part.to[0]-plate.from[0]), y2=px(plate.to[1]-part.from[1])
+                assert x>=0 && y>=0 && x2<=w && y2<=h : "Outside plate: ${part.name}"
+                graphics.drawImage(src,x,y,x2,y2,uv[0],uv[1],uv[2],uv[3],null)
+            }
+            graphics.dispose()
+            javax.imageio.ImageIO.write(image,'png',new File(output,group.name+'.png'))
+            new File(output,group.name+'.png.mcmeta').text='{"texture":{"blur":true,"clamp":true}}'
+        }
+    }
+}
+processResources {
+    dependsOn fieldEquipment
+    from sheets
+    exclude 'assets/fairmont/textures/gui/**'
+}

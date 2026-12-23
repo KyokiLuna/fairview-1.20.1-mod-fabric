@@ -1,0 +1,55 @@
+knock -61 70 -42|Find the box marked GLASS|Jeff>Dad wrapped every single glass in a sheet of newspaper. Across the bottom of a tumbler I can read my old address in the houses for sale.
+knock -70 64 -29|Unroll the hall runner|Jeff>There's a strip of wallpaper behind the baseboard with pencil marks all the way up. Two sets. I measure myself against the taller one.
+knock -80 64 -43|Look for the two chipped mugs|Margaret>Put them back where your father had them. He reaches for his coffee in the dark. If you move it six inches we'll hear about it till Christmas.
+knock -70 70 -42|Recover the missing marble|Jeff>It rolls out of my pillowcase. Liu couldn't have been up here since we brought the desk in. I check the wall for a hole.
+wall -45 64 -65|Check the dented lockers|Liu>The vice principal gave me the combination over the phone. He said if the door sticks, lift the corner with your shoe.
+wall -34 64 -70|Find the seating plan|Jeff>Woods, Woods. The teacher has us down as twins. Liu has already corrected her in pen and added an inch to his height.
+wall -29 64 -80|Look for the athletic fees|School office>No student is to collect money for transit, uniforms or access to the gymnasium. Report any further collections in person.
+wall -35 64 -59|Read the folded bus schedule|Jeff>Someone put a big red X over the stop by our house. The next nearest one is a mile away.
+paper -45 64 -69|Read the writing inside the locker|Jeff>Under the metal lip there's a list of dates. Every Monday and Thursday since September. Today's a Monday.
+paper -40 64 -74|Look for an empty seat|Jeff>A girl is wiping the writing off a desk with the cuff of her sweater. When I sit down she puts both feet on her bag.
+paper -28 64 -67|Return the dropped pencil|Classmate>Keep it. I've got a whole box. My mother bought me a new one every time they took mine. I had to start hiding them from her.
+room -70 70 -41|Look under your door|Jeff>One of the keys is the size of a fingernail. It opens the little metal bank we used to keep next to the bunk bed.
+room -61 70 -40|Find the bank in the linen closet|Jeff>Grandma sent it back with us last summer. No money in it. Just the wrappers from the rolls of pennies and a receipt from the bus depot.
+room -81 64 -44|Check the kitchen calendar|Jeff>Mom has circled a Friday in June. First day of summer. I count backward from it and run out of places to put my finger.
+room -69 64 -23|Walk back to the tire tracks|Jeff>I keep expecting him to come running up from the corner. Every time the crossing changes I can hear the little metal tabs in his shoes.
+copy -67 64 9|Check the shelter timetable|Transit>Route 14. Outbound school service. First bus 7.16. Allow up to four minutes for traffic at the crossing.
+copy -35 64 -7|Time the crossing from the curb|Jeff>I wait through the whole light. Forty seconds. If the driver was sitting here at seven twelve, he couldn't have seen how it started.
+copy -35 64 -59|Find the attendance sheet|Jeff>Both of us on time. A green check next to Liu. A line around my name in red that goes through the sheet underneath.
+copy 29 64 -29|Look for the other side of the receipt|Jeff>The woman at the counter pulls an entire morning out of the register. There we are, reflected in the glass behind her. In the right order for once.
+call -82 64 71|Check the waiting room|Jeff>They took the names off the patient board. I can see three clean rectangles where the dust hasn't settled yet.
+call -69 64 67|Try the information desk|Ruth>They've all gone home. I can't give you their numbers. If you're the other boy, there's somebody in the parking lot who wants to speak to you.
+call -55 64 54|Find the man with the route sheet|Mr Vale>He asked me to tell you he saw the end of it in his mirror. He's scared they'll take his license if he says he had his back to you.
+call -52 64 10|Try the public phone|Operator>We have an incoming call for a Woods residence. The line has been engaged for twenty-three minutes. Please ask the subscriber to replace the receiver.
+cake -72 64 25|Find the paper plates|Jeff>I recognize Barbara's handwriting on the top one. Seven twelve. She lets me have that one and pours the chips onto the next.
+cake -66 64 34|Unfold the extra chairs|Billy>That's your brother's. My mom said he probably won't make it. Probably means you still have to put the chair out.
+cake -59 64 50|Fix the loose end of the bunting|Jeff>Billy holds my ankle like he's keeping me on the ground. For a minute I can see over the fence. Three boards on the grass. Nobody around.
+cake -66 64 23|Let the last guests through|Barbara>Mind the punch. Somebody already got the hem of my dress. If there's a knock after this, leave it. Everybody's here.
+unwrap -80 64 75|Count the blue stripes back to the desk|Jeff>Last Tuesday there were twelve. I get to eleven today. Ruth says it's because I'm taking longer steps. She walks next to me with her hands open.
+unwrap -70 64 68|Check the visitor ledger|Jeff>Dad comes at the same time every day. He writes his name like a man signing a check. Liu draws a different little house beside his every time.
+unwrap -70 64 77|Open the envelope on the sill|Liu>I waited till you were asleep to write this. You said the same thing four times while I was here. I'm not going to tell Mom. You can tell me if it was a dream.
+unwrap -74 64 85|Ask Ruth to turn the mirror around|Ruth>It's on wheels. Just turn it away again if you've had enough. You decide when we're done today.
+together -35 64 -59|Take Liu back to the school entrance|Liu>They offered me a seat by the teacher. I asked for my old one. If you're going to be writing answers on your hand I want to be able to see them.
+together -66 64 9|Read the new sign at the stop|Jeff>BUS STOP TEMPORARILY SUSPENDED. There's a phone number. Liu borrows a pen and writes FOR HOW LONG in the blank space.
+together 54 64 -31|Try the photo booth with Liu|Jeff>Four flashes, four faces exactly the same. Liu tears off the best one and folds it into his wallet. He's looking at me in all four.
+together 18 64 66|Show him the house in the reeds|Liu>It only looks like it's floating from the other side. There's a path all the way round. Look. Somebody's been taking their bike down it.
+bath -79 70 -43|Listen beside the desk|Jeff>One glass marble working its way from left to right. I can follow it through the wood. At the end of its run I hear Liu breathe in.
+bath -61 70 -42|Listen outside the other bedroom|Peter>Just leave the pictures in the camera. We can decide tomorrow. Let him have one good day in this house, Margaret.
+bath -78 64 -33|Check the camera on the table|Jeff>The last picture is of four people laughing at something. My mouth looks right. I press the arrow. In the next one the corners are already falling.
+bath -70 64 -29|Check the dark front glass|Jeff>I hold the picture up at arm's length. My reflection fits inside it. I keep the button down until the little screen goes black.
+hide -35 64 21|Follow the sound of a broadcast|Radio>One patient transported. Please clear the emergency entrance. The street outside the Woods address is closed to through traffic.
+hide -35 64 53|Cross under the service lights|Jeff>A row of moths works at the glass. Every wing sounds like a book falling shut. I have to put my hands over my ears.
+hide 12 64 58|Look for the bicycle tracks|Jeff>In the wet gravel I can see the little train of diamonds Liu pointed out. The back tire has a bare patch about the length of my thumb.
+hide 18 64 80|Check the back of the shack|Jeff>The bicycle is here. No chain. I turn the wheel and the diamonds come round with a little shine on them from the water.
+notices -67 64 10|Monday   /   Check the missing notices|Jeff>Mom's picture is from the company picnic. Dad's been cut out of the same shot. There's an inch of his sleeve in hers.
+notices -70 64 68|Wednesday   /   Listen at the hospital|Ruth>He asked us to get rid of the mirror. He can see the bed next to him in it. We keep telling him nobody else is in that room.
+notices -35 64 -58|Friday   /   Read the school circular|Principal>Service resumes Monday. Children must travel in pairs. The collection for the Woods family has been suspended at the request of the surviving relative.
+notices 54 64 -31|Sunday   /   Look through the shop window|Jeff>The little photo strip is up by the register. Somebody has folded it exactly down the middle so I'm in the picture by myself.
+screen 96 64 -31|Find the first camera timestamp|Jeff>The tape stops at 11.08. My hand is on the door in the last frame. The woman behind the counter is already looking past me.
+screen 50 65 67|Compare the angle from the pier|Jeff>The water is black until the crossing changes. Then the street appears in it upside down. For a second I can see who was standing behind the camera.
+screen 81 64 59|Read the second statement|Fairmont Police>Caller places the subject at the end of the public dock at 11.08. Description includes a hospital bracelet on the right wrist.
+screen 18 64 73|Look under the cot|Jeff>My bracelet is still here. I used it to hold the papers together on the first night. I turn it over. Nobody ever wrote a name on it.
+report -52 64 10|Listen at the call box|Dispatcher>Yes, I believe you. Tell me the number printed under the receiver. No, you can leave it hanging. Go inside with the others.
+report 15 64 -31|Find the first stack of papers|Jeff>The man with the string round his fingers is arguing with the delivery driver. The front page is wrong. He wants them to take the whole stack back.
+report 81 64 60|Read the correction at the station|Fairmont Police>The second child described in this morning's edition was a reflection. There was one child in the room. The family requests privacy.
+report -37 64 22|Pass the house one last time|Jeff>There's cardboard over the window. In the front room a man in shirtsleeves is moving the clock back four minutes. I wait till he puts the cover on.

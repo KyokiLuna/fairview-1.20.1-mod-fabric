@@ -1,0 +1,104 @@
+{
+  "phone": {
+    "sounds": [
+      "fairmont:ringing"
+    ],
+    "subtitle": "sound.fairmont.phone"
+  },
+  "slash": {
+    "sounds": [
+      "fairmont:slice"
+    ],
+    "subtitle": "sound.fairmont.slash"
+  },
+  "late": {
+    "sounds": [
+      {
+        "name": "fairmont:after_midnight",
+        "stream": true
+      }
+    ]
+  },
+  "porch": {
+    "sounds": [
+      {
+        "name": "fairmont:porch",
+        "stream": true
+      }
+    ]
+  },
+  "rewind": {
+    "sounds": [
+      {
+        "name": "fairmont:rewind",
+        "stream": true
+      }
+    ]
+  },
+  "sugar": {
+    "sounds": [
+      {
+        "name": "fairmont:sugar",
+        "stream": true
+      }
+    ]
+  },
+  "garage": {
+    "sounds": [
+      {
+        "name": "fairmont:garage",
+        "stream": true
+      }
+    ]
+  },
+  "ward": {
+    "sounds": [
+      {
+        "name": "fairmont:ward",
+        "stream": true
+      }
+    ]
+  },
+  "headphones": {
+    "sounds": [
+      {
+        "name": "fairmont:headphones",
+        "stream": true
+      }
+    ]
+  },
+  "city_lights": {
+    "sounds": [
+      {
+        "name": "fairmont:city_lights",
+        "stream": true
+      }
+    ]
+  },
+  "grip": {
+    "sounds": [
+      {
+        "name": "fairmont:grip",
+        "stream": true
+      }
+    ]
+  },
+  "draw": {
+    "sounds": [
+      {
+        "name": "fairmont:draw",
+        "stream": true
+      }
+    ]
+  },
+  "gurgle": {
+    "sounds": [
+      "fairmont:gurgle"
+    ]
+  },
+  "aerate": {
+    "sounds": [
+      "fairmont:aerate"
+    ]
+  }
+}

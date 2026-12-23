@@ -1,0 +1,1 @@
+{"targets": ["print"], "passes": [{"name": "fairmont_film", "intarget": "minecraft:main", "outtarget": "print", "uniforms": [{"name": "Grade", "values": [1.04, 1.01, 0.97]}]}, {"name": "blit", "intarget": "print", "outtarget": "minecraft:main"}]}

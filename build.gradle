@@ -1,0 +1,62 @@
+plugins {
+    id 'fabric-loom' version '1.6.12'
+}
+group = 'fairmont'
+version = '0.3.0'
+repositories { mavenCentral() }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings 'net.fabricmc:yarn:1.20.1+build.10:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.15.11'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.2+1.20.1'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+}
+java { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+tasks.withType(JavaCompile).configureEach { options.release = 17; options.encoding='UTF-8' }
+test { useJUnitPlatform() }
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'probeBuild', project.hasProperty('probe')
+    filesMatching('fabric.mod.json') { expand version:project.version }
+    from('art') { include 'Jeff-Night.bbmodel'; into 'assets/fairmont/rig' ; rename { 'night.bbmodel' } }
+}
+def asset = file('art/Jeff-Night.bbmodel')
+def generated = layout.buildDirectory.dir('fairmontResources')
+tasks.register('nightTexture') {
+    inputs.file asset
+    outputs.dir generated
+    doLast {
+        def tex = new groovy.json.JsonSlurper().parse(asset).textures[0]
+        assert tex.uv_width == 256 && tex.uv_height == 256
+        def out = generated.get().file('assets/fairmont/textures/jeff.png').asFile
+        out.parentFile.mkdirs()
+        out.bytes = tex.source.split(',')[1].decodeBase64()
+    }
+}
+processResources { dependsOn nightTexture; from generated }
+if(project.hasProperty('probe')) {
+    sourceSets.main.java.srcDir 'src/probe/java'
+    processResources {
+        filesMatching('fabric.mod.json') {
+            filter { it.replace('"fairmont.FairmontClient"', '"fairmont.FairmontClient","fairmont.StoryProbe"') }
+        }
+    }
+    loom.runs.client {
+        runDir 'build/story-probe'
+        programArgs '--username','RouteTester','--quickPlaySingleplayer','Studio','--width','1056','--height','660'
+        vmArgs '-Xmx2G','-XX:ActiveProcessorCount=4'
+    }
+}
+tasks.register('verifyPackage') {
+    dependsOn remapJar
+    doLast {
+        def entries = zipTree(remapJar.archiveFile.get().asFile)
+        assert entries.matching { include '**/*Probe*' }.isEmpty()
+        assert !entries.matching { include 'fabric.mod.json' }.singleFile.text.contains('Probe')
+        ['fairmont/Jeff.class','fairmont/Resident.class','assets/fairmont/textures/jeff.png','assets/fairmont/rig/night.bbmodel','data/fairmont/worldgen/world_preset/fairview.json','fairview.bin.gz','assets/fairmont/textures/field/journal.png','assets/fairmont/textures/field/book.png','assets/fairmont/textures/field/bag.png'].each { name ->
+            assert entries.matching { include name }.files.size()==1
+        }
+    }
+}
+if (!project.hasProperty('probe')) { check.dependsOn verifyPackage }
+apply from: 'gradle/field.gradle'

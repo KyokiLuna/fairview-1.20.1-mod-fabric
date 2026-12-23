@@ -1,0 +1,14 @@
+.gradle/
+build/
+run/
+out/
+*.log
+__pycache__/
+
+/dist/
+/logs/
+*.class
+
+# Keep the earlier Night Study playtest logs and saves local.
+/verification/*
+!/verification/fairview/

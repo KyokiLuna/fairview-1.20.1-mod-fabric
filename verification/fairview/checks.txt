@@ -1,0 +1,4 @@
+Main scenes 121
+Investigation stops 55
+Campaign reached both free-roam cameras
+40044 walkable positions, 176 markers, 0 outside interaction range

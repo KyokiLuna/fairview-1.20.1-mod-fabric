@@ -1,0 +1,3 @@
+gradlew.bat whitespace=cr-at-eol
+*.md whitespace=-blank-at-eol
+src/main/resources/assets/fairmont/font/dejavu-license.txt -whitespace

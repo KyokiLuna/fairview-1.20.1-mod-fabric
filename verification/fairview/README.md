@@ -1,0 +1,7 @@
+# Fairview 0.3.0 test record
+
+- A disposable installation with Fabric API and the release mod had no saves. In the [World tab](preset.png), cycling the normal presets showed Fairview. Create New World built the [driveway scene](start.png). After Save and leave, reopening the named world [resumed the second line](reopen.png) without a second template import.
+- The [route trace](route.txt) is from a separate development client. The test used fresh metadata with the Fairview generator settings and no region files or campaign marker. The driver visits scene targets programmatically and uses assists. It continued through the coda, both cameras, crafting and furnace handlers, armor, a vehicle, animal inventory, remains cleanup and a TV. The cleanup check verified the 12,000-tick deadline and shortened the final wait.
+- [Clearance results](checks.txt) use the collision grid from that run. They measure reachable space near each objective, including investigation stops. They do not measure navigation quality or walking time.
+- Later UI changes were checked separately in an isolated Prism extraction at 1056 × 660 and GUI scale 2. See the [satchel](satchel.png), [map](map.png), [condition chart](condition.png), [care](care.png), [equipment](equipment.png), [residents](residents.png) and [dialogue](dialogue.png).
+- The release JAR excludes the probe. The source includes it for developer testing. The full human playthrough, alternate routes and sustained performance remain unverified.
